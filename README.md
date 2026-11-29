@@ -75,6 +75,7 @@
 ## Tools
 
 * [AncestryLLM](https://github.com/sodejm/AncestryLLM) - Local-first CLI and interactive tools for researching family history with GEDCOM and RootsMagic data; optional AI assistance is explicit opt-in.
+* [Vaulted Roots GEDCOM Viewer](https://vaultedroots.com/gedcom-viewer.html) - Free in-browser GEDCOM viewer with a searchable list of everyone in the file, a summary (people, couples, generations, surnames) and a printable family tree poster. No account; the file is read locally and never uploaded.
 
 ## Parsers
 
