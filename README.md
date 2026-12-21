@@ -75,6 +75,7 @@
 ## Tools
 
 * [AncestryLLM](https://github.com/sodejm/AncestryLLM) - Local-first CLI and interactive tools for researching family history with GEDCOM and RootsMagic data; optional AI assistance is explicit opt-in.
+* [GEDCOM Check](https://gedcomcheck.its01.com) - Check and repair a GEDCOM 5.5 file in the browser (basic GEDCOM 7 support): finds broken cross-references, duplicate record IDs and wrong text encoding, and writes a repaired copy. The file never leaves the browser.
 
 ## Parsers
 
