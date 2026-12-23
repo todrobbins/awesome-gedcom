@@ -71,6 +71,7 @@
 * [Domorium for JetBrains IDEs](https://plugins.jetbrains.com/plugin/33323-gedcom) - the same, for IntelliJ IDEA and the rest of the JetBrains platform
 * [Domorium for Obsidian](https://community.obsidian.md/plugins/domorium) - edit `.ged` files inside an Obsidian vault, on desktop and mobile
 * [Domorium Web](https://domorium.com) - validate and edit a GEDCOM file in the browser with nothing to install; the file is read locally and never uploaded
+* [Kinleaf](https://kinleaftree.com/) - Browser-based family tree editor and GEDCOM viewer with PDF, HTML and Excel export, a file checker and ancestor charts.
 
 ## Tools
 
