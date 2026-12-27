@@ -75,6 +75,7 @@
 ## Tools
 
 * [AncestryLLM](https://github.com/sodejm/AncestryLLM) - Local-first CLI and interactive tools for researching family history with GEDCOM and RootsMagic data; optional AI assistance is explicit opt-in.
+* [Stemmoria](https://stemmoria.com/?lang=en) - Offline desktop genealogy application for Windows and Linux with GEDCOM import/export, consistency checks, printable family trees, and support for 23 languages (including RTL).
 
 ## Parsers
 
