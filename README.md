@@ -75,6 +75,8 @@
 ## Tools
 
 * [AncestryLLM](https://github.com/sodejm/AncestryLLM) - Local-first CLI and interactive tools for researching family history with GEDCOM and RootsMagic data; optional AI assistance is explicit opt-in.
+* [tracing-family-trees](https://github.com/Starslayer74/tracing-family-trees) - Open-source, human-in-the-loop genealogy research, GEDCOM auditing, and photo-staging skill for Antigravity and Claude Code.
+
 
 ## Parsers
 
