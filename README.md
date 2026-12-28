@@ -75,6 +75,7 @@
 ## Tools
 
 * [AncestryLLM](https://github.com/sodejm/AncestryLLM) - Local-first CLI and interactive tools for researching family history with GEDCOM and RootsMagic data; optional AI assistance is explicit opt-in.
+* [genealogy-research-skill](https://github.com/wiltodelta/genealogy-research-skill) - Evidence-first GEDCOM 5.5.1/7.0 toolkit and coding-agent skill: demographic validation, sparse Cholesky inbreeding, DNA triangulation, SVG fan charts, and standalone HTML family tree atlas with fail-closed living-person redaction.
 
 ## Parsers
 
