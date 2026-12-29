@@ -114,6 +114,7 @@
 
 ### Python
 * [gedcompy](https://github.com/rory/gedcompy) - Python library to parse and work with GEDCOM (geneology/family tree) files
+* [open-genealogy-kit](https://github.com/ParaProServices/open-genealogy-kit) - Free Python toolkit and read-only MCP server for genealogy: checks GEDCOM files, hides living people by default, checks evidence and DNA matches, formats citations, and lists 61 archives and directories in 19 countries.
 * [python-gedcom](https://github.com/madprime/python-gedcom) - Python module for parsing, analyzing, and manipulating GEDCOM files
 * [python-gedcom-parser](https://github.com/rootsdev/python-gedcom-parser) - Python parser for GEDCOM 5.5 format
 * [simplepyged](https://github.com/dijxtra/simplepyged) - A simple Python GEDCOM parser
