@@ -39,6 +39,7 @@
 
 * [FTAnalyzer](https://github.com/ShammyLevva/FTAnalyzer) - FTAnalyzer let's you export GEDCOM file to .csv file, has GUI, available for Windows and Mac
 * [twineconvert](https://twineconvert.com/gedcom-to-csv) - In-browser GEDCOM to CSV converter. No install, no upload, files stay on your device. Preserves family relationships via FAM/INDI ID links and keeps fuzzy dates ("BEF 1850", "ABT JUN 1923") as strings instead of forcing ISO.
+* [Kinfoly GEDCOM to CSV](https://kinfoly.com/gedcom-to-csv) - In-browser GEDCOM to CSV converter, no upload or account needed.
 
 ### DOT
 
@@ -75,6 +76,7 @@
 ## Tools
 
 * [AncestryLLM](https://github.com/sodejm/AncestryLLM) - Local-first CLI and interactive tools for researching family history with GEDCOM and RootsMagic data; optional AI assistance is explicit opt-in.
+* [Kinfoly GEDCOM Viewer](https://kinfoly.com/gedcom-viewer) - Free in-browser viewer and checker for GEDCOM 5.5, 5.5.1 and 7.0 files; the file never leaves your computer.
 
 ## Parsers
 
