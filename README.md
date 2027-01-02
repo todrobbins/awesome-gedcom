@@ -30,6 +30,7 @@
     - [Rust](#rust)
     - [Scala](#scala)
   - [Visualization](#visualization)
+    - [JavaScript](#javascript)
     - [TypeScript](#typescript) 
   - [License](#license)
 
@@ -135,6 +136,9 @@
 * [gedcom](https://github.com/davidmoten/gedcom) - Scala library to parse GEDCOM files (common genealogy format)
 
 ## Visualization
+
+### JavaScript
+* [Genealines](https://github.com/eden91940/genealines) - self-hosted family tree website with metro-map, couples and map views; includes a one-way GEDCOM to JSON importer
 
 ### TypeScript
 * [topola](https://github.com/PeWu/topola) - library for embedding genealogy tree visualizations on web pages
